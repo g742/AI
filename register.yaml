@@ -1,0 +1,11 @@
+id: instagram-bridge
+url: "http://localhost:8090"
+as_token: "someappservicetoken"
+hs_token: "somehomeservertoken"
+sender_localpart: "instagrambot"
+rate_limited: false
+namespaces:
+  users:
+    - regex: "@instagram_.*:example.org"
+      exclusive: true
+

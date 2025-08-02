@@ -1,0 +1,7 @@
+homeserverUrl: "https://matrix.example.org"
+domain: "example.org"
+owner: "@youradmin:example.org"
+registration: "register.yaml"
+store: "./store"
+logLevel: "info"
+
